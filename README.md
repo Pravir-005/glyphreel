@@ -9,7 +9,7 @@
 **Watch any video as live ASCII art.** glyphreel is a small desktop player that turns MP4 (and MKV, AVI, MOV, WebM) files
 into characters in real time - in full colour or classic mono - with sound and multi-language audio tracks.
 
-![glyphreel playing a video in colour](assets/screenshot.png)
+![glyphreel playing a video in colour](assets/Demo_local.png)
 
 <details>
 <summary>Mono theme screenshot</summary>
