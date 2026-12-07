@@ -12,3 +12,4 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and the proje
 - Fullscreen and auto-hiding control bars that reappear at the top / bottom edge.
 - Audio playback through ffplay with an audio-track (language) selector and mute.
 - `glyphreel [video]` command, `python -m glyphreel`, `--version`.
+- `glyphreel --about` prints a feature overview and credits.

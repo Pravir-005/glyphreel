@@ -56,6 +56,7 @@ glyphreel                  # open the window, then press O
 glyphreel movie.mp4        # open a file straight away
 python -m glyphreel movie.mp4
 glyphreel --version
+glyphreel --about          # what it does, features, and who made it
 ```
 
 ### Keyboard shortcuts
