@@ -10,6 +10,8 @@
 into characters in real time - in full colour or classic mono - with sound and multi-language audio tracks.
 
 ![glyphreel playing a video in colour](assets/Demo_local.png)
+![glyphreel playing a video in colour](assets/Demo_local2.png)
+
 
 <details>
 <summary>Mono theme screenshot</summary>
