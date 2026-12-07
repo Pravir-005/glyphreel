@@ -1,7 +1,7 @@
 # glyphreel
 
 [![CI](https://github.com/Pravir-005/glyphreel/actions/workflows/ci.yml/badge.svg)](https://github.com/Pravir-005/glyphreel/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/glyphreel?color=blue)](https://pypi.org/project/glyphreel/)
+[![PyPI Version](https://img.shields.io/pypi/v/lmbench-llm.svg?logo=pypi&logoColor=white)](https://pypi.org/project/glyphreel/)
 [![Tests](https://img.shields.io/github/actions/workflow/status/Pravir-005/glyphreel/ci.yml?branch=main&label=tests)](https://github.com/Pravir-005/glyphreel/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
