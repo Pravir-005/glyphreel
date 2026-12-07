@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glyphreel"
+version = "0.1.0"
+description = "A desktop video player that renders videos as live ASCII art - colour or mono, with audio and multi-language tracks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Pravir Nihar Maity" }]
+keywords = ["ascii", "ascii-art", "video", "video-player", "terminal", "tkinter", "opencv"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video :: Display",
+    "Topic :: Artistic Software",
+]
+dependencies = ["opencv-python>=4.8", "numpy>=1.24", "Pillow>=10.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5", "build", "twine"]
+
+[project.urls]
+Homepage = "https://github.com/Pravir-005/glyphreel"
+Issues = "https://github.com/Pravir-005/glyphreel/issues"
+Changelog = "https://github.com/Pravir-005/glyphreel/blob/main/CHANGELOG.md"
+
+[project.scripts]
+glyphreel = "glyphreel.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

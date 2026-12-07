@@ -1,0 +1,11 @@
+---
+name: Feature request
+about: Suggest an idea
+labels: enhancement
+---
+
+**What would you like glyphreel to do?**
+
+**Why is it useful?**
+
+**Alternatives you considered**
