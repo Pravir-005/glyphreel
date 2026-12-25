@@ -10,6 +10,7 @@ from tkinter import filedialog, messagebox, ttk
 from PIL import Image, ImageTk
 
 from . import __version__
+from .about import about_text
 from .audio import AudioPlayer, probe_tracks, track_label
 from .config import RAMPS, ROTATIONS, SPEEDS, THEMES, VIDEO_TYPES
 from .converter import build_atlas, fit_grid, frame_to_image, rotate_frame
