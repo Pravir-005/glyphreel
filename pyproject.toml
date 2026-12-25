@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "glyphreel"
-version = "0.1.0"
+version = "0.1.1"
 description = "A desktop video player that renders videos as live ASCII art - colour or mono, with audio and multi-language tracks."
 readme = "README.md"
 requires-python = ">=3.10"

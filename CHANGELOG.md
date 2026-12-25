@@ -3,6 +3,10 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-25
+### Fixed
+- Crash on every launch caused by the missing `--about` argument.
+
 ## [0.1.0] - 2026-12-08
 ### Added
 - Tkinter desktop player that renders video as live ASCII art (OpenCV + a numpy glyph atlas).

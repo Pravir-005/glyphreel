@@ -10,7 +10,6 @@ from tkinter import filedialog, messagebox, ttk
 from PIL import Image, ImageTk
 
 from . import __version__
-from .about import about_text
 from .audio import AudioPlayer, probe_tracks, track_label
 from .config import RAMPS, ROTATIONS, SPEEDS, THEMES, VIDEO_TYPES
 from .converter import build_atlas, fit_grid, frame_to_image, rotate_frame
@@ -417,9 +416,10 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="glyphreel", description="Play videos as ASCII art.")
     ap.add_argument("video", nargs="?", help="optional video file to open at launch")
     ap.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
+    ap.add_argument("--about", action="store_true", help="show what glyphreel does and who made it")
     args = ap.parse_args(argv)
     if args.about:
-        print(about_text)
+        print(about_text())
         return
     App(args.video).mainloop()
 
